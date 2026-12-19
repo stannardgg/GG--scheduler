@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager / Xcode build artifacts
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Built app bundle (reproducible via scripts/build_app.sh)
+/GG日程.app/
+
+# WorkBuddy local workspace data (session logs & memory)
+.workbuddy/
+
+# Local environment / secrets
+.env
+.env.*
+*.local
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
