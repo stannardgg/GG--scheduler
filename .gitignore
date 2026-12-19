@@ -7,10 +7,13 @@
 # Swift Package Manager / Xcode build artifacts
 .build/
 .swiftpm/
+build/
 DerivedData/
 xcuserdata/
 *.xcuserstate
 *.xcscmblueprint
+*.dSYM/
+*.dSYM.zip
 
 # Built app bundle (reproducible via scripts/build_app.sh)
 /GG日程.app/
@@ -27,3 +30,8 @@ xcuserdata/
 *.log
 *.tmp
 *.swp
+
+# Editor / IDE
+.idea/
+.vscode/
+*.code-workspace
